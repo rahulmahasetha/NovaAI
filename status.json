@@ -1,5 +1,5 @@
 {
-  "enabled": false,
+  "enabled": true,
   "minVersion": "1.0.0",
   "message": "NovaAI is currently disabled by the developer."
 }
