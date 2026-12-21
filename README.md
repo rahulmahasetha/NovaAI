@@ -2,85 +2,52 @@
 
 ![Downloads](https://img.shields.io/github/downloads/rahulmahasetha/NovaAI/total?style=for-the-badge&color=2563eb&label=Downloads)
 ![Release](https://img.shields.io/github/v/release/rahulmahasetha/NovaAI?style=for-the-badge&color=10b981&label=Latest%20Version)
-![Platform](https://img.shields.io/badge/Platform-macOS%20(Universal)-0f172a?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-macOS%20%7C%20Windows-0f172a?style=for-the-badge)
 
-**NovaAI** is a fast, private, AI-powered interview & technical problem-solving copilot for macOS.
-
----
-
-## Download
-
-- **[Download NovaAI.dmg (v1.0.0)](https://github.com/rahulmahasetha/NovaAI/releases/latest/download/NovaAI.dmg)**
+**NovaAI v2.0.0** — Fast, private, AI-powered interview, coding, and document copilot for macOS and Windows.
 
 ---
 
-## How to Install on macOS
+## Download (v2.0.0)
 
-1. **Download** `NovaAI.dmg` from the link above.
-2. **Open** `NovaAI.dmg` and drag **NovaAI.app** into your **Applications** folder.
-3. **Clear macOS quarantine** (only needed once if macOS says the app cannot be verified):
-   Open **Terminal** and run:
+- **macOS (Apple Silicon & Intel):** [Download NovaAI.dmg (v2.0.0)](https://github.com/rahulmahasetha/NovaAI/releases/download/v2.0.0/NovaAI.dmg)
+- **Windows (x64 & x86):** [Download NovaAI-Setup-2.0.0.exe](https://github.com/rahulmahasetha/NovaAI/releases/download/v2.0.0/NovaAI-Setup-2.0.0.exe)
+
+---
+
+## How to Install
+
+### macOS
+1. Open `NovaAI.dmg` and drag **NovaAI.app** into **Applications**.
+2. Clear quarantine once if macOS warns:
    ```bash
    xattr -cr /Applications/NovaAI.app
    ```
-4. **Launch NovaAI** from Applications or Spotlight (`Cmd + Space` → `NovaAI`).
-5. **Grant Permissions** when prompted once:
-   - **Microphone** (for voice input & live interview listening)
-   - **Screen Recording** (for `Cmd + Shift + S` instant screen capture & solve)
+3. Launch **NovaAI** and grant **Microphone** & **Screen Recording** permissions when prompted.
+
+### Windows
+1. Download and run `NovaAI-Setup-2.0.0.exe`.
+2. If SmartScreen shows **"Windows protected your PC"**, click **More info → Run anyway**.
 
 ---
 
-## First-Time Setup (5-Step Wizard)
-
-1. **Welcome** — Click **Start Setup**.
-2. **Configure AI Providers** — Enter **Groq API Key A** and **Groq API Key B** (required for automatic failover and sub-second responses). Key C and Google Gemini are optional.
-   - Get free Groq keys at [console.groq.com](https://console.groq.com).
-3. **Voice Transcription** — Select **Local Whisper (Offline)** so all speech stays private on your Mac.
-4. **Local Whisper Engine** — NovaAI automatically creates an isolated Python virtual environment and installs Whisper locally.
-5. **Speech Model Setup** — Click **Download Turbo Model** so offline transcription is ready immediately.
-
-Once setup finishes, NovaAI runs quietly in the background without cluttering your Dock.
+## What's New in v2.0.0
+- **Original PDF & Formatted Text Viewer:** View PDFs in their exact original page format or formatted text cards with **Full Screen**, **Review with AI** (humanized summary & feedback), **Copy**, and **Delete**.
+- **Window Sizing & Snapping:** `-` / `+` header buttons + **Left / Right / Up / Down** screen snap (`Cmd+Opt+Arrow` / `Ctrl+Alt+Arrow`), clean frameless window without traffic lights or edge resize arrows.
+- **Hold Mic & Auto Answer:** Hold the mic button continuously or use Auto Answer for live interview Q&A.
+- **One-Click Auto-Update:** Open **Settings → About & Updates** to check and install new versions automatically.
 
 ---
 
-## How to Use NovaAI
-
-### Keyboard Shortcuts
+## Shortcuts
 | Shortcut | Action |
 |---|---|
-| `Cmd + Shift + V` | Show / hide NovaAI assistant windows on any screen or fullscreen app |
-| `Cmd + Shift + C` | Open / hide the Chat window on your current screen |
-| `Cmd + Shift + S` | Silently capture your screen and stream the answer |
+| `Cmd/Ctrl + Shift + V` | Show / hide NovaAI on any screen or fullscreen app |
+| `Cmd/Ctrl + Shift + C` | Open / hide Chat window |
+| `Cmd/Ctrl + Shift + S` | Silent screen capture & solve |
 | `Alt + R` | Start / stop voice listening |
+| `Cmd/Ctrl + Opt/Alt + Arrow` | Snap window Left / Right / Up / Down |
 | `Cmd + ,` | Open Settings |
-| `Cmd + Opt + Shift + Q` | Quit NovaAI |
-
-### Chat, Code & Context
-- **Ask anything:** Type a coding problem, system design question, or single tech term (e.g. `react`, `jwt`, `docker`), or paste a screenshot directly into the chat box.
-- **Line-by-line code explanations:** Code answers include the full code first, followed by a line-by-line breakdown, approach, complexity, edge cases, and optimization notes.
-- **Copy individual messages:** Every message has its own **Copy** button at the bottom.
-- **Attach context (`+` button):** Click the `+` icon in the chat box to view stored counts and add:
-  - **Notes** (or type `remember ...` / `delete my ...`)
-  - **Job Description** (tailors answers to the target role)
-  - **Resume** (PDF, DOCX, or TXT)
-  - **Project Codebase** (indexes your project folder for fast codebase Q&A)
-
-### Voice Modes
-- **Hold Mic:** Hold the mic button to record continuously until you release.
-- **Auto Answer:** Automatically listens and answers interviewer questions in real time.
-- **Glance / Deep:** Switch between concise spoken bullets (**Glance**) and full detailed explanations (**Deep**).
-
-### Automatic Software Updates
-- Open **Settings (`Cmd + ,`) → About & Updates** and click **Check for Updates**.
-- Whenever a new version is released, click **Update & Restart** to download, install, and relaunch automatically.
 
 ---
-
-## Next Version Coming Soon
-
-> **v1.1.0 & beyond — Coming Soon!**
-> More performance improvements, expanded voice & UI refinements, and new productivity features are on the way. Stay tuned and use **Settings → Check for Updates** to get new releases automatically.
-
----
-
 Developed by **Rahul Mahaseth** · All rights reserved.
